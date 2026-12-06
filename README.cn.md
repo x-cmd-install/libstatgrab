@@ -48,12 +48,12 @@ x install libstatgrab
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-06 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-08 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-15 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-06 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-11 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-16 | 1 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -61,6 +61,25 @@ x install libstatgrab
 |------|-----:|----------|
 | [libstatgrab-0.92.2.tar.gz](https://github.com/i-scream/libstatgrab/releases/download/LIBSTATGRAB_0_92_2/libstatgrab-0.92.2.tar.gz) | 827.1 KiB | `native/unknown` |
 | [libstatgrab-0.92.2.tar.gz.asc](https://github.com/i-scream/libstatgrab/releases/download/LIBSTATGRAB_0_92_2/libstatgrab-0.92.2.tar.gz.asc) | 1.8 KiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/libstatgrab) 上共有 **141** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**131** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.92.1` | ⚠️ outdated |
+| Debian 14 | `0.92.1` | ⚠️ outdated |
+| Debian 13 | `0.92.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.92.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.92.1` | ⚠️ outdated |
+| Arch | `0.92.1` | ⚠️ outdated |
+| Homebrew | `0.92.2` | ✅ latest |
+| Fedora rawhide | `0.92.2` | ✅ latest |
+| Nix unstable | `0.92.1` | ⚠️ outdated |
+| Void | `0.92.1` | ⚠️ outdated |
+| Alpine edge | `0.92.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.92.1` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -71,4 +90,4 @@ libstatgrab 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T08:30:19Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:04:28Z._
