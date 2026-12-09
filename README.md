@@ -14,14 +14,14 @@ x install libstatgrab
 
 ## Code insight
 
-Total: **20,534** lines of code across **88** files in the top 5 languages.
+Total: **16,679** lines of code across **89** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 11,382 | 1,494 | 2,126 | 38 |
-| Xml | 5,676 | 0 | 283 | 24 |
+| AsciiDoc | 1,749 | 0 | 853 | 25 |
 | CHeader | 1,252 | 198 | 140 | 8 |
-| M4 | 986 | 330 | 127 | 9 |
+| M4 | 1,004 | 330 | 127 | 9 |
 | Autoconf | 632 | 103 | 136 | 9 |
 
 ## Source
@@ -33,7 +33,7 @@ Total: **20,534** lines of code across **88** files in the top 5 languages.
 ## Release
 
 - **Latest**: `LIBSTATGRAB_0_92_2` (2026-11-25)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-12-08
 - **Assets in release**: 2
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **20,534** lines of code across **88** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 30 · **Open PRs**: 6 · **Closed issues**: 47 · **Open issues**: 48 · **Commits**: 955
+- **Releases**: 34 · **Merged PRs**: 30 · **Open PRs**: 3 · **Closed issues**: 47 · **Open issues**: 48 · **Commits**: 962
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-09 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-11 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-13 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-18 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-09 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-10 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-10 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-12 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-14 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-19 | 1 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for libstatgrab lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:27:25Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:31:26Z._
